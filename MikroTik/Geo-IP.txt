@@ -152,10 +152,13 @@ $update url=https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ae/i
 {:delay 2}
 $update url=https://raw.githubusercontent.com/ipverse/rir-ip/master/country/uz/ipv4-aggregated.txt description="Uzbekistan(UZ)" delimiter=("\n")
 {:delay 2}
+$update url=https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ve/ipv4-aggregated.txt description="Venezuela (VE)" delimiter=("\n")
+{:delay 2}
 $update url=https://raw.githubusercontent.com/ipverse/rir-ip/master/country/vn/ipv4-aggregated.txt description="Vietnam(VN)" delimiter=("\n")
 {:delay 2}
 $update url=https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ye/ipv4-aggregated.txt description="Yemen(YE)" delimiter=("\n")
 {:delay 2}
 #SOURCES:
 #https://labcrasher.com/2022/02/10/geo-blocking-what-is-it-who-to-block-and-how/
+#https://support.zerotek.com/en/articles/14173969-recommended-countries-for-blocking-to-mitigate-cybersecurity-threats
 
